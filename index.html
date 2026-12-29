@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#f6f8f9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0d161a" media="(prefers-color-scheme: dark)">
   <title>Pratik Kumar Singh</title>
-  <meta name="description" content="Computer Science undergraduate at NIT Delhi building backend systems, machine learning models, and developer tools. Open-source contributor to Coil and Stylus.">
+  <meta name="description" content="Computer Science undergraduate at NIT Delhi building backend systems, machine learning models, and browser tools. Creator of MarginFold; contributor to Coil and Stylus.">
   <meta property="og:title" content="Pratik Kumar Singh">
   <meta property="og:description" content="NIT Delhi CSE undergraduate. Creator of MarginFold, contributor to Coil and Stylus, building ML, backend, and systems software.">
   <meta property="og:type" content="website">
@@ -57,59 +57,87 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="frame">
-    <aside class="rail" aria-label="Profile and navigation">
-      <div class="rail-inner">
-        <div class="identity">
-          <p class="name"><a href="#top">Pratik Kumar Singh</a></p>
-          <p class="role">B.Tech Computer Science<br>NIT Delhi, 2023–2027</p>
-          <p class="location">New Delhi, India</p>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span class="brand-name">Pratik Kumar Singh</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#opensource">Open source</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-resume" href="assets/Pratik_Kumar_Singh_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Switch color theme">
+          <span class="theme-swatch" aria-hidden="true"></span>
+          <span class="theme-label" id="themeLabel">Dark</span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-track" aria-hidden="true">
+      <div class="scroll-bar" id="scrollBar"></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>I build practical software across machine learning, backend services, and browser tools.</h1>
+          <p class="lead">
+            Computer Science undergraduate at NIT Delhi. I work across Python, PyTorch, FastAPI, Kotlin, and JavaScript, with a live Chrome extension and merged upstream fixes in Coil and Stylus.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="assets/Pratik_Kumar_Singh_Resume.pdf" target="_blank" rel="noopener noreferrer">View resume (PDF)</a>
+            <a class="btn btn-secondary" href="assets/Pratik_Kumar_Singh_Resume.pdf" download="Pratik_Kumar_Singh_Resume.pdf">Download PDF</a>
+            <a class="link-quiet" href="#work">Explore work</a>
+          </div>
+          <p class="availability">Open to software engineering and ML internships starting January 2027.</p>
         </div>
 
-        <nav class="toc" aria-label="Sections">
-          <a href="#work">Selected work</a>
-          <a href="#opensource">Open source</a>
-          <a href="#more">More repositories</a>
-          <a href="#skills">Skills and education</a>
-          <a href="#contact">Contact</a>
-        </nav>
-
-        <div class="rail-footer">
-          <div class="profile-links">
+        <aside class="dossier" aria-label="Quick profile facts">
+          <dl class="dossier-list">
+            <div>
+              <dt>Education</dt>
+              <dd>NIT Delhi, B.Tech CSE (2023–2027)</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>New Delhi, India</dd>
+            </div>
+            <div>
+              <dt>Open source</dt>
+              <dd>3 merged PRs in Coil &amp; Stylus</dd>
+            </div>
+            <div>
+              <dt>Competitive programming</dt>
+              <dd>LeetCode 1700+ across 20+ contests</dd>
+            </div>
+          </dl>
+          <div class="dossier-links">
             <a href="https://github.com/Pratik0182" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://www.linkedin.com/in/pratik0182/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://leetcode.com/u/Pratik182/" target="_blank" rel="noopener noreferrer">LeetCode</a>
-            <a href="assets/Pratik_Kumar_Singh_Resume.pdf" download="Pratik_Kumar_Singh_Resume.pdf">Resume PDF</a>
+            <a href="mailto:pkumarjee2006@gmail.com">Email</a>
           </div>
-          <button type="button" class="theme-btn" id="themeToggle" aria-label="Switch color theme">
-            <span class="theme-swatch" aria-hidden="true"></span>
-            <span id="themeLabel">Dark theme</span>
-          </button>
-        </div>
+        </aside>
       </div>
-    </aside>
+    </section>
 
-    <main id="main" class="content">
-      <section id="top" class="intro">
-        <h1>I build practical software across machine learning, backend services, and browser tools.</h1>
-        <p class="lead">
-          Computer Science undergraduate at the National Institute of Technology, Delhi. Most of my time goes into Python, PyTorch, FastAPI, Kotlin, and shipping tools people actually use, alongside open-source fixes in Coil and Stylus.
-        </p>
-        <div class="intro-actions">
-          <a class="action-primary" href="assets/Pratik_Kumar_Singh_Resume.pdf" target="_blank" rel="noopener noreferrer">View resume (PDF)</a>
-          <a class="action-secondary" href="assets/Pratik_Kumar_Singh_Resume.pdf" download="Pratik_Kumar_Singh_Resume.pdf">Download PDF</a>
-          <a class="action-quiet" href="#work">Selected work</a>
-        </div>
-        <p class="availability">Open to software engineering and ML internships starting January 2027.</p>
-      </section>
-
-      <section id="work" class="section" aria-labelledby="work-heading">
+    <section id="work" class="section" aria-labelledby="work-heading">
+      <div class="container">
         <div class="section-head work-head">
           <div>
             <h2 id="work-heading">Selected work</h2>
-            <p class="section-note">Four projects with real code, tests, or live users.</p>
+            <p class="section-note">Four projects with real code, outputs, tests, or live users.</p>
           </div>
-          <div class="filter-bar" role="group" aria-label="Filter projects by area">
+          <div class="filter-track" id="filterTrack" role="group" aria-label="Filter projects by area">
+            <span class="filter-pill" id="filterPill" aria-hidden="true"></span>
             <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
             <button type="button" class="filter-btn" data-filter="ml" aria-pressed="false">ML</button>
             <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false">Backend</button>
@@ -117,109 +145,256 @@
           </div>
         </div>
 
-        <article class="project project-featured" data-tags="tools">
-          <div class="project-top">
-            <div class="project-brand">
-              <img src="assets/marginfold-icon.png" width="28" height="28" alt="" class="project-icon">
-              <h3>MarginFold</h3>
+        <div class="project-list">
+          <!-- Project 1: MarginFold -->
+          <article class="project" data-tags="tools">
+            <div class="project-body">
+              <div class="project-header">
+                <img src="assets/marginfold-icon.png" width="28" height="28" alt="" class="project-icon">
+                <div>
+                  <h3>MarginFold</h3>
+                  <p class="project-meta">Chrome extension, JavaScript, MV3, MIT</p>
+                </div>
+              </div>
+              <p class="project-summary">
+                A Chrome and Brave extension that moves ChatGPT follow-up questions into nested sidebar branches anchored to the exact sentence you highlight, so side questions stop burying the main answer.
+              </p>
+              <div class="project-stats" aria-label="MarginFold highlights">
+                <div><strong>v1.1.0</strong><span>live on store</span></div>
+                <div><strong>26+</strong><span>CI unit &amp; CDP checks</span></div>
+                <div><strong>Local</strong><span>no account needed</span></div>
+              </div>
+              <div class="project-links">
+                <a class="link-primary" href="https://chromewebstore.google.com/detail/hdmhiomjlmdclioabcaodhekpiglbfik" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+                <a href="https://github.com/Pratik0182/MarginFold" target="_blank" rel="noopener noreferrer">Source code</a>
+                <a href="https://github.com/Pratik0182/MarginFold/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">Release v1.1.0</a>
+              </div>
+              <div class="notes-block">
+                <button type="button" class="notes-toggle" aria-expanded="false" aria-controls="notes-marginfold">
+                  <span class="notes-sign" aria-hidden="true">+</span>
+                  <span>Engineering notes</span>
+                </button>
+                <div class="notes-panel" id="notes-marginfold" hidden>
+                  <div class="notes-inner">
+                    <ul class="project-facts">
+                      <li>Built in plain JavaScript inside a closed Shadow DOM so ChatGPT CSS updates never break the sidebar.</li>
+                      <li>Composer, rename, and search fields live inside isolated same-origin iframes so page keyboard shortcuts never eat keystrokes.</li>
+                      <li>Branches, drafts, pins, and highlight colors persist in <code>chrome.storage.local</code>; CI runs unit tests and headless Chrome over CDP.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
             </div>
-            <span class="project-meta">Chrome extension, MIT, v1.1.0</span>
-          </div>
 
-          <p class="project-summary">
-            A Chrome and Brave extension that keeps ChatGPT follow-up questions in nested sidebar branches anchored to the exact sentence you highlight, so side questions stop burying the main answer.
-          </p>
+            <figure class="plate">
+              <div class="plate-surface plate-dark">
+                <img src="assets/marginfold-demo.gif" width="854" height="480" alt="MarginFold demo showing a follow-up opening in a sidebar branch while the original ChatGPT answer stays put" loading="eager">
+              </div>
+              <figcaption>Recorded from MarginFold v1.1.0 on a biology study thread.</figcaption>
+            </figure>
+          </article>
 
-          <figure class="demo-frame">
-            <img src="assets/marginfold-demo.gif" width="854" height="480" alt="MarginFold demo showing a ChatGPT answer staying put while a follow-up opens in a sidebar branch and gets searched later" loading="eager">
-            <figcaption>Recorded from MarginFold v1.1.0 running on a biology study thread.</figcaption>
-          </figure>
+          <!-- Project 2: UNet Landslide Prediction -->
+          <article class="project project-flip" data-tags="ml">
+            <div class="project-body">
+              <div class="project-header">
+                <div>
+                  <h3>UNet Landslide Prediction</h3>
+                  <p class="project-meta">Python, PyTorch, CNNs, HDF5</p>
+                </div>
+              </div>
+              <p class="project-summary">
+                Semantic segmentation pipeline for detecting landslides from 14-channel multispectral satellite imagery. Structured as modular dataloader, trainer, and evaluator components with pre-trained weights included.
+              </p>
+              <div class="project-stats" aria-label="Model metrics">
+                <div><strong>98.8%</strong><span>pixel accuracy</span></div>
+                <div><strong>0.75</strong><span>precision</span></div>
+                <div><strong>0.76</strong><span>F1 score</span></div>
+              </div>
+              <div class="project-links">
+                <a class="link-primary" href="https://github.com/Pratik0182/unet-landslide-prediction" target="_blank" rel="noopener noreferrer">Source code</a>
+              </div>
+              <div class="notes-block">
+                <button type="button" class="notes-toggle" aria-expanded="false" aria-controls="notes-unet">
+                  <span class="notes-sign" aria-hidden="true">+</span>
+                  <span>Engineering notes</span>
+                </button>
+                <div class="notes-panel" id="notes-unet" hidden>
+                  <div class="notes-inner">
+                    <ul class="project-facts">
+                      <li>Custom HDF5 dataloader handling 14-channel multispectral inputs and binary segmentation masks.</li>
+                      <li>Trained for 50 epochs, batch size 32, learning rate 1e-4, and 128×128 patches with CLI modes for train, test, and checkpoint resume.</li>
+                      <li>Pre-trained model weights are committed in the repository for reproducible evaluation.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
 
-          <ul class="project-facts">
-            <li>Built in plain JavaScript (Manifest V3) inside a closed Shadow DOM so ChatGPT CSS updates do not break the panel.</li>
-            <li>Composer, rename, and search inputs run in isolated same-origin iframes so page keyboard shortcuts never eat keystrokes.</li>
-            <li>Saves branches, drafts, pins, and highlight colors locally in <code>chrome.storage.local</code> with no separate account.</li>
-            <li>Tested in CI with unit tests and headless Chrome over CDP (26 unit and routing tests plus layout, tooltip, and SPA navigation checks).</li>
-          </ul>
+            <figure class="plate">
+              <div class="plate-surface plate-light">
+                <img src="assets/unet-results.gif" width="900" height="160" alt="UNet segmentation output comparing RGB input, NDVI vegetation, slope, ground truth mask, predicted mask, and overlay" loading="lazy">
+              </div>
+              <figcaption>RGB input, NDVI, slope, ground truth mask, predicted mask, and overlay.</figcaption>
+            </figure>
+          </article>
 
-          <div class="project-links">
-            <a href="https://chromewebstore.google.com/detail/hdmhiomjlmdclioabcaodhekpiglbfik" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
-            <a href="https://github.com/Pratik0182/MarginFold" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
-            <a href="https://github.com/Pratik0182/MarginFold/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">Release v1.1.0</a>
-          </div>
-        </article>
+          <!-- Project 3: OffloadX -->
+          <article class="project" data-tags="backend tools">
+            <div class="project-body">
+              <div class="project-header">
+                <div>
+                  <h3>OffloadX</h3>
+                  <p class="project-meta">Kotlin, Android SDK, Django REST, ONNX</p>
+                </div>
+              </div>
+              <p class="project-summary">
+                Android computation-offloading application that pairs with a laptop Hub and routes image, video, PDF, and text jobs based on battery level, network type, and input size.
+              </p>
+              <div class="project-stats" aria-label="OffloadX capabilities">
+                <div><strong>4</strong><span>job types routed</span></div>
+                <div><strong>3×</strong><span>ONNX upscaling</span></div>
+                <div><strong>Tailscale</strong><span>remote pairing</span></div>
+              </div>
+              <div class="project-links">
+                <a class="link-primary" href="https://github.com/Pratik0182/OffloadX" target="_blank" rel="noopener noreferrer">Source code</a>
+              </div>
+              <div class="notes-block">
+                <button type="button" class="notes-toggle" aria-expanded="false" aria-controls="notes-offloadx">
+                  <span class="notes-sign" aria-hidden="true">+</span>
+                  <span>Engineering notes</span>
+                </button>
+                <div class="notes-panel" id="notes-offloadx" hidden>
+                  <div class="notes-inner">
+                    <ul class="project-facts">
+                      <li>Contributed to rule-based execution routing using battery level, network type, and input size, alongside QR pairing, Tailscale connectivity, and bearer-token auth.</li>
+                      <li>Added execution-history tracking and performance benchmarking plus ONNX 3× image upscaling with DirectML/CPU fallback.</li>
+                      <li>Contributed to video storyboard generation and Windows Hub packaging.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
 
-        <article class="project" data-tags="ml">
-          <div class="project-top">
-            <h3>UNet Landslide Prediction</h3>
-            <span class="project-meta">Python, PyTorch, CNNs</span>
-          </div>
-          <p class="project-summary">
-            Semantic segmentation pipeline for identifying landslides from 14-channel multispectral satellite imagery. Trained a U-Net model to 98.8% pixel accuracy, 0.75 precision, and 0.76 F1 score.
-          </p>
-          <figure class="demo-frame demo-frame-compact">
-            <img src="assets/unet-results.gif" width="900" height="160" alt="UNet segmentation output comparing RGB satellite input, NDVI vegetation, slope, ground truth mask, predicted mask, and overlay" loading="lazy">
-            <figcaption>Sample predictions: RGB input, NDVI, slope, ground truth mask, predicted mask, and overlay.</figcaption>
-          </figure>
-          <details class="project-more">
-            <summary>Implementation details</summary>
-            <ul class="project-facts">
-              <li>Custom HDF5 dataloader handling 14-channel multispectral inputs and binary segmentation masks, split into modular dataloader, trainer, and evaluator components.</li>
-              <li>Tuned for 50 epochs, batch size 32, learning rate 1e-4, and 128×128 patches with CLI modes for train, test, and checkpoint resume.</li>
-              <li>Pre-trained model weights are committed in the repository for reproducible evaluation.</li>
-            </ul>
-          </details>
-          <div class="project-links">
-            <a href="https://github.com/Pratik0182/unet-landslide-prediction" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
-          </div>
-        </article>
+            <figure class="plate">
+              <div class="plate-surface plate-diagram">
+                <div class="diagram-flow" role="img" aria-label="OffloadX architecture: Android app sends jobs through rule-based router and Tailscale bearer auth to Django REST Hub with ONNX DirectML/CPU workers">
+                  <div class="diag-node">
+                    <span class="diag-kicker">Client</span>
+                    <strong>Android App (Kotlin)</strong>
+                    <span class="diag-sub">Image, video, PDF, text jobs</span>
+                  </div>
+                  <div class="diag-arrow" aria-hidden="true"></div>
+                  <div class="diag-node diag-node-accent">
+                    <span class="diag-kicker">Decision layer</span>
+                    <strong>Rule-based Router</strong>
+                    <span class="diag-sub">Battery · Network · Input size</span>
+                  </div>
+                  <div class="diag-arrow" aria-hidden="true"></div>
+                  <div class="diag-node">
+                    <span class="diag-kicker">Secure transport</span>
+                    <strong>QR Pair + Tailscale</strong>
+                    <span class="diag-sub">Bearer-token authorization</span>
+                  </div>
+                  <div class="diag-arrow" aria-hidden="true"></div>
+                  <div class="diag-split">
+                    <div class="diag-mini">
+                      <strong>Local execution</strong>
+                      <span>When offline or light</span>
+                    </div>
+                    <div class="diag-mini diag-mini-accent">
+                      <strong>Django REST Hub</strong>
+                      <span>ONNX 3× DirectML / CPU</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <figcaption>Request routing and cross-network Hub execution flow.</figcaption>
+            </figure>
+          </article>
 
-        <article class="project" data-tags="backend tools">
-          <div class="project-top">
-            <h3>OffloadX</h3>
-            <span class="project-meta">Kotlin, Django REST, Android</span>
-          </div>
-          <p class="project-summary">
-            Android computation-offloading app that routes image, video, PDF, and text jobs to a Python/Django REST Hub running on a laptop based on battery level, network type, and input size.
-          </p>
-          <details class="project-more">
-            <summary>Implementation details</summary>
-            <ul class="project-facts">
-              <li>Contributed to rule-based execution routing, QR-based Hub pairing, Tailscale cross-network connectivity, and bearer-token authorization.</li>
-              <li>Added execution-history and performance benchmarking alongside ONNX 3× image upscaling with DirectML/CPU fallback.</li>
-              <li>Worked on video storyboard generation and Windows Hub packaging.</li>
-            </ul>
-          </details>
-          <div class="project-links">
-            <a href="https://github.com/Pratik0182/OffloadX" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
-          </div>
-        </article>
+          <!-- Project 4: QR Attendance System -->
+          <article class="project project-flip" data-tags="backend">
+            <div class="project-body">
+              <div class="project-header">
+                <div>
+                  <h3>QR Attendance System</h3>
+                  <p class="project-meta">FastAPI, SQLAlchemy, SQLite, Jinja2</p>
+                </div>
+              </div>
+              <p class="project-summary">
+                Full-stack classroom attendance app with separate teacher and student workflows. Uses HMAC-signed, expiring QR tokens and same-subnet checks to prevent forgery and remote check-ins.
+              </p>
+              <div class="project-stats" aria-label="QR Attendance highlights">
+                <div><strong>HMAC</strong><span>signed QR tokens</span></div>
+                <div><strong>Subnet</strong><span>proximity check</span></div>
+                <div><strong>2 roles</strong><span>teacher &amp; student</span></div>
+              </div>
+              <div class="project-links">
+                <a class="link-primary" href="https://github.com/Pratik0182/qr-attendance-system" target="_blank" rel="noopener noreferrer">Source code</a>
+              </div>
+              <div class="notes-block">
+                <button type="button" class="notes-toggle" aria-expanded="false" aria-controls="notes-qr">
+                  <span class="notes-sign" aria-hidden="true">+</span>
+                  <span>Engineering notes</span>
+                </button>
+                <div class="notes-panel" id="notes-qr" hidden>
+                  <div class="notes-inner">
+                    <ul class="project-facts">
+                      <li>Implemented HMAC-signed, time-limited QR tokens paired with same-subnet validation to block screenshot sharing and remote submissions.</li>
+                      <li>Designed SQLAlchemy models for students, courses, and attendance records backed by SQLite.</li>
+                      <li>Built Jinja2 dashboards for live QR sessions, attendance history, and manual teacher overrides.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
 
-        <article class="project" data-tags="backend">
-          <div class="project-top">
-            <h3>QR Attendance System</h3>
-            <span class="project-meta">FastAPI, SQLAlchemy, SQLite</span>
-          </div>
-          <p class="project-summary">
-            Full-stack classroom attendance app with separate teacher and student workflows. Uses HMAC-signed, expiring QR tokens and same-subnet validation to block token forgery and remote check-ins.
-          </p>
-          <details class="project-more">
-            <summary>Implementation details</summary>
-            <ul class="project-facts">
-              <li>Designed SQLAlchemy models for students, courses, and attendance records backed by SQLite.</li>
-              <li>Built Jinja2 teacher dashboards covering live QR sessions, attendance history, and manual entry overrides.</li>
-            </ul>
-          </details>
-          <div class="project-links">
-            <a href="https://github.com/Pratik0182/qr-attendance-system" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
-          </div>
-        </article>
-      </section>
+            <figure class="plate">
+              <div class="plate-surface plate-diagram">
+                <div class="diagram-flow" role="img" aria-label="QR Attendance flow: Teacher dashboard issues HMAC-signed expiring QR code, student scans and passes same-subnet check, record saved in SQLite via SQLAlchemy">
+                  <div class="diag-node">
+                    <span class="diag-kicker">Teacher workflow</span>
+                    <strong>FastAPI Dashboard</strong>
+                    <span class="diag-sub">Live session &amp; manual override</span>
+                  </div>
+                  <div class="diag-arrow" aria-hidden="true"></div>
+                  <div class="diag-node diag-node-accent">
+                    <span class="diag-kicker">Token issuance</span>
+                    <strong>HMAC-Signed QR</strong>
+                    <span class="diag-sub">Short expiry prevents replay</span>
+                  </div>
+                  <div class="diag-arrow" aria-hidden="true"></div>
+                  <div class="diag-split">
+                    <div class="diag-mini">
+                      <strong>Signature check</strong>
+                      <span>Tampered tokens rejected</span>
+                    </div>
+                    <div class="diag-mini">
+                      <strong>Subnet check</strong>
+                      <span>Same local classroom network</span>
+                    </div>
+                  </div>
+                  <div class="diag-arrow" aria-hidden="true"></div>
+                  <div class="diag-node">
+                    <span class="diag-kicker">Persistence</span>
+                    <strong>SQLAlchemy + SQLite</strong>
+                    <span class="diag-sub">Courses, students &amp; history</span>
+                  </div>
+                </div>
+              </div>
+              <figcaption>Token signing, classroom network verification, and record flow.</figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
 
-      <section id="opensource" class="section" aria-labelledby="oss-heading">
+    <section id="opensource" class="section" aria-labelledby="oss-heading">
+      <div class="container">
         <div class="section-head">
           <h2 id="oss-heading">Open source</h2>
-          <p class="section-note">Merged upstream pull requests in widely used repositories.</p>
+          <p class="section-note">Merged upstream pull requests in production repositories.</p>
         </div>
 
         <div class="pr-list">
@@ -229,6 +404,7 @@
               <span class="pr-title">Use intrinsic SVG size for fallback viewBox when scaling by density</span>
             </div>
             <div class="pr-meta">
+              <span class="pr-badge">Merged</span>
               <span>#3730</span>
               <span>~12k stars</span>
             </div>
@@ -240,6 +416,7 @@
               <span class="pr-title">Fix colorizer per-token state leaks and swatch marker tracking</span>
             </div>
             <div class="pr-meta">
+              <span class="pr-badge">Merged</span>
               <span>#2286</span>
               <span>~7.1k stars</span>
             </div>
@@ -251,93 +428,113 @@
               <span class="pr-title">Scope indent_mozdoc and indent_conditional in beautify</span>
             </div>
             <div class="pr-meta">
+              <span class="pr-badge">Merged</span>
               <span>#2285</span>
               <span>~7.1k stars</span>
             </div>
           </a>
         </div>
-      </section>
 
-      <section id="more" class="section" aria-labelledby="more-heading">
-        <div class="section-head">
-          <h2 id="more-heading">More repositories</h2>
-          <p class="section-note">Smaller experiments and coursework worth a quick look.</p>
+        <div class="sub-head">
+          <h3>More repositories</h3>
         </div>
 
-        <div class="repo-table" role="table" aria-label="Additional GitHub repositories">
-          <a class="repo-row" role="row" href="https://github.com/Pratik0182/traffic-anomaly-detection" target="_blank" rel="noopener noreferrer">
-            <span class="repo-name">traffic-anomaly-detection</span>
-            <span class="repo-desc">Network and traffic anomaly detection experiments</span>
-            <span class="repo-lang">Python</span>
+        <div class="repo-grid">
+          <a class="repo-card" href="https://github.com/Pratik0182/traffic-anomaly-detection" target="_blank" rel="noopener noreferrer">
+            <div class="repo-card-top">
+              <strong>traffic-anomaly-detection</strong>
+              <span>Python</span>
+            </div>
+            <p>Network and traffic anomaly detection experiments.</p>
           </a>
-          <a class="repo-row" role="row" href="https://github.com/Pratik0182/bonfire" target="_blank" rel="noopener noreferrer">
-            <span class="repo-name">bonfire</span>
-            <span class="repo-desc">Small custom programming language</span>
-            <span class="repo-lang">Python</span>
+          <a class="repo-card" href="https://github.com/Pratik0182/bonfire" target="_blank" rel="noopener noreferrer">
+            <div class="repo-card-top">
+              <strong>bonfire</strong>
+              <span>Python</span>
+            </div>
+            <p>Small custom programming language implementation.</p>
           </a>
-          <a class="repo-row" role="row" href="https://github.com/Pratik0182/slime" target="_blank" rel="noopener noreferrer">
-            <span class="repo-name">slime</span>
-            <span class="repo-desc">Pixel-art catching game built in Godot</span>
-            <span class="repo-lang">GDScript</span>
+          <a class="repo-card" href="https://github.com/Pratik0182/slime" target="_blank" rel="noopener noreferrer">
+            <div class="repo-card-top">
+              <strong>slime</strong>
+              <span>GDScript</span>
+            </div>
+            <p>Pixel-art catching game built in Godot.</p>
           </a>
-          <a class="repo-row" role="row" href="https://github.com/Pratik0182/dsa" target="_blank" rel="noopener noreferrer">
-            <span class="repo-name">dsa</span>
-            <span class="repo-desc">LeetCode problem solutions (1700+ rating, 20+ contests)</span>
-            <span class="repo-lang">Python</span>
+          <a class="repo-card" href="https://github.com/Pratik0182/dsa" target="_blank" rel="noopener noreferrer">
+            <div class="repo-card-top">
+              <strong>dsa</strong>
+              <span>Python</span>
+            </div>
+            <p>LeetCode solutions (1700+ rating, 20+ contests).</p>
           </a>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="skills" class="section" aria-labelledby="skills-heading">
-        <div class="section-head">
-          <h2 id="skills-heading">Skills and education</h2>
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div>
+          <h2 id="about-heading">Background &amp; skills</h2>
+          <p class="about-copy">
+            I study Computer Science at the National Institute of Technology, Delhi (2023–2027). I enjoy working close to real constraints: multispectral data pipelines, cross-network Android offloading, security-minded web APIs, and UI tools tested in headless browsers.
+          </p>
+          <p class="about-copy">
+            Outside coursework, I solve algorithmic problems on <a href="https://leetcode.com/u/Pratik182/" target="_blank" rel="noopener noreferrer">LeetCode</a> (1700+ rating, 20+ contests) and fix real bugs in open-source projects like Coil and Stylus.
+          </p>
         </div>
 
-        <dl class="spec-grid">
-          <div>
-            <dt>Education</dt>
-            <dd>
-              <strong>National Institute of Technology, Delhi</strong><br>
-              B.Tech in Computer Science and Engineering, 2023–2027
-            </dd>
-          </div>
-          <div>
-            <dt>Problem solving</dt>
-            <dd>1700+ rating on <a href="https://leetcode.com/u/Pratik182/" target="_blank" rel="noopener noreferrer">LeetCode</a> across 20+ contests.</dd>
-          </div>
+        <dl class="skills-list">
           <div>
             <dt>Languages</dt>
-            <dd>Python, C++, C, Kotlin, GDScript, JavaScript (for browser tooling).</dd>
+            <dd>Python, C++, C, Kotlin, GDScript, JavaScript</dd>
           </div>
           <div>
-            <dt>Frameworks and tools</dt>
-            <dd>FastAPI, Django, Django REST Framework, Flask, PyTorch, NumPy, Pandas, SQLAlchemy, SQLite, Android SDK, Git, Linux, Vim, Bash.</dd>
+            <dt>Frameworks &amp; libraries</dt>
+            <dd>FastAPI, Django, Django REST Framework, Flask, PyTorch, NumPy, Pandas, SQLAlchemy, Android SDK</dd>
+          </div>
+          <div>
+            <dt>Databases &amp; tools</dt>
+            <dd>SQL, SQLite, Git/GitHub, Linux, Vim, Bash</dd>
           </div>
           <div>
             <dt>Focus areas</dt>
-            <dd>Machine learning, deep learning, computer vision, image segmentation, REST API design, client-server architecture, data structures and algorithms.</dd>
+            <dd>Machine learning, deep learning, computer vision, image segmentation, REST API design, client-server architecture, DSA</dd>
           </div>
         </dl>
-      </section>
+      </div>
+    </section>
 
-      <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
-        <h2 id="contact-heading">Get in touch</h2>
-        <p class="contact-copy">
-          Available for software engineering and ML internships starting January 2027. Email is the fastest way to reach me.
-        </p>
-        <div class="contact-links">
-          <a class="action-primary" href="mailto:pkumarjee2006@gmail.com">pkumarjee2006@gmail.com</a>
-          <button type="button" class="action-secondary" id="copyEmail" data-email="pkumarjee2006@gmail.com">Copy email</button>
-          <a class="action-secondary" href="assets/Pratik_Kumar_Singh_Resume.pdf" download="Pratik_Kumar_Singh_Resume.pdf">Download resume</a>
-          <a class="action-quiet" href="https://www.linkedin.com/in/pratik0182/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-inner">
+        <div>
+          <h2 id="contact-heading">Get in touch</h2>
+          <p class="contact-copy">
+            Looking for software engineering and ML internships starting January 2027. Email is the fastest way to reach me.
+          </p>
         </div>
-      </section>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:pkumarjee2006@gmail.com">pkumarjee2006@gmail.com</a>
+          <button type="button" class="btn btn-secondary copy-btn" id="copyEmail" data-email="pkumarjee2006@gmail.com">
+            <span class="copy-text">Copy email</span>
+          </button>
+          <a class="btn btn-secondary" href="assets/Pratik_Kumar_Singh_Resume.pdf" download="Pratik_Kumar_Singh_Resume.pdf">Download resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-      <footer class="site-footer">
-        <p>© 2026 Pratik Kumar Singh. Source on <a href="https://github.com/Pratik0182/Pratik0182.github.io" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
-      </footer>
-    </main>
-  </div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Pratik Kumar Singh</p>
+      <div class="footer-links">
+        <a href="https://github.com/Pratik0182" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/pratik0182/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://leetcode.com/u/Pratik182/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+        <a href="https://github.com/Pratik0182/Pratik0182.github.io" target="_blank" rel="noopener noreferrer">Site source</a>
+      </div>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>
