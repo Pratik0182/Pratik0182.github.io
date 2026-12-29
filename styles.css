@@ -156,17 +156,15 @@ button:focus-visible {
   flex: none;
 }
 
-.brand-mark {
-  width: 28px;
-  height: 28px;
+.brand-avatar {
+  display: block;
+  width: 30px;
+  height: 30px;
   border-radius: 8px;
-  background: var(--accent);
-  color: var(--accent-ink);
-  display: grid;
-  place-items: center;
-  font-family: var(--serif);
-  font-size: 17px;
-  font-weight: 500;
+  object-fit: cover;
+  border: 1px solid var(--rule);
+  background: #ffffff;
+  flex: none;
 }
 
 .brand-name {
@@ -278,17 +276,28 @@ button:focus-visible {
 .hero h1 {
   margin: 0;
   font-family: var(--serif);
-  font-size: clamp(32px, 4.1vw, 46px);
+  font-size: clamp(38px, 4.9vw, 56px);
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: -0.028em;
+  color: var(--ink);
+}
+
+.hero-sub {
+  margin: 14px 0 0;
+  font-family: var(--serif);
+  font-size: clamp(20px, 2.2vw, 24px);
   font-weight: 400;
-  line-height: 1.13;
-  letter-spacing: -0.022em;
-  max-width: 22ch;
+  line-height: 1.32;
+  letter-spacing: -0.012em;
+  color: var(--ink);
+  max-width: 34ch;
   text-wrap-style: balance;
 }
 
 .lead {
-  margin: 20px 0 0;
-  font-size: 16.5px;
+  margin: 16px 0 0;
+  font-size: 16px;
   line-height: 1.64;
   color: var(--muted);
   max-width: 56ch;
