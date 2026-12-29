@@ -12,7 +12,33 @@
   <meta property="og:description" content="NIT Delhi CSE undergraduate. Creator of MarginFold, contributor to Coil and Stylus, building ML, backend, and systems software.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pratik0182.github.io/">
+  <meta property="og:image" content="https://pratik0182.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pratik Kumar Singh">
+  <meta name="twitter:description" content="NIT Delhi CSE undergraduate. Creator of MarginFold, contributor to Coil and Stylus.">
+  <meta name="twitter:image" content="https://pratik0182.github.io/assets/og-image.png">
+  <link rel="canonical" href="https://pratik0182.github.io/">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Pratik Kumar Singh",
+      "url": "https://pratik0182.github.io/",
+      "email": "mailto:pkumarjee2006@gmail.com",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "National Institute of Technology, Delhi"
+      },
+      "sameAs": [
+        "https://github.com/Pratik0182",
+        "https://www.linkedin.com/in/pratik0182/",
+        "https://leetcode.com/u/Pratik182/"
+      ]
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -53,7 +79,7 @@
             <a href="https://github.com/Pratik0182" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://www.linkedin.com/in/pratik0182/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://leetcode.com/u/Pratik182/" target="_blank" rel="noopener noreferrer">LeetCode</a>
-            <a href="mailto:pkumarjee2006@gmail.com">Email</a>
+            <a href="assets/Pratik_Kumar_Singh_Resume.pdf" download="Pratik_Kumar_Singh_Resume.pdf">Resume PDF</a>
           </div>
           <button type="button" class="theme-btn" id="themeToggle" aria-label="Switch color theme">
             <span class="theme-swatch" aria-hidden="true"></span>
@@ -70,18 +96,28 @@
           Computer Science undergraduate at the National Institute of Technology, Delhi. Most of my time goes into Python, PyTorch, FastAPI, Kotlin, and shipping tools people actually use, alongside open-source fixes in Coil and Stylus.
         </p>
         <div class="intro-actions">
-          <a class="action-primary" href="#work">Read selected work</a>
-          <a class="action-secondary" href="mailto:pkumarjee2006@gmail.com">pkumarjee2006@gmail.com</a>
+          <a class="action-primary" href="assets/Pratik_Kumar_Singh_Resume.pdf" target="_blank" rel="noopener noreferrer">View resume (PDF)</a>
+          <a class="action-secondary" href="assets/Pratik_Kumar_Singh_Resume.pdf" download="Pratik_Kumar_Singh_Resume.pdf">Download PDF</a>
+          <a class="action-quiet" href="#work">Selected work</a>
         </div>
+        <p class="availability">Open to software engineering and ML internships starting January 2027.</p>
       </section>
 
       <section id="work" class="section" aria-labelledby="work-heading">
-        <div class="section-head">
-          <h2 id="work-heading">Selected work</h2>
-          <p class="section-note">Four projects with real code, tests, or live users.</p>
+        <div class="section-head work-head">
+          <div>
+            <h2 id="work-heading">Selected work</h2>
+            <p class="section-note">Four projects with real code, tests, or live users.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by area">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="ml" aria-pressed="false">ML</button>
+            <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false">Backend</button>
+            <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Tools</button>
+          </div>
         </div>
 
-        <article class="project project-featured">
+        <article class="project project-featured" data-tags="tools">
           <div class="project-top">
             <div class="project-brand">
               <img src="assets/marginfold-icon.png" width="28" height="28" alt="" class="project-icon">
@@ -113,7 +149,7 @@
           </div>
         </article>
 
-        <article class="project">
+        <article class="project" data-tags="ml">
           <div class="project-top">
             <h3>UNet Landslide Prediction</h3>
             <span class="project-meta">Python, PyTorch, CNNs</span>
@@ -121,6 +157,10 @@
           <p class="project-summary">
             Semantic segmentation pipeline for identifying landslides from 14-channel multispectral satellite imagery. Trained a U-Net model to 98.8% pixel accuracy, 0.75 precision, and 0.76 F1 score.
           </p>
+          <figure class="demo-frame demo-frame-compact">
+            <img src="assets/unet-results.gif" width="900" height="160" alt="UNet segmentation output comparing RGB satellite input, NDVI vegetation, slope, ground truth mask, predicted mask, and overlay" loading="lazy">
+            <figcaption>Sample predictions: RGB input, NDVI, slope, ground truth mask, predicted mask, and overlay.</figcaption>
+          </figure>
           <details class="project-more">
             <summary>Implementation details</summary>
             <ul class="project-facts">
@@ -134,7 +174,7 @@
           </div>
         </article>
 
-        <article class="project">
+        <article class="project" data-tags="backend tools">
           <div class="project-top">
             <h3>OffloadX</h3>
             <span class="project-meta">Kotlin, Django REST, Android</span>
@@ -155,7 +195,7 @@
           </div>
         </article>
 
-        <article class="project">
+        <article class="project" data-tags="backend">
           <div class="project-top">
             <h3>QR Attendance System</h3>
             <span class="project-meta">FastAPI, SQLAlchemy, SQLite</span>
@@ -287,8 +327,9 @@
         </p>
         <div class="contact-links">
           <a class="action-primary" href="mailto:pkumarjee2006@gmail.com">pkumarjee2006@gmail.com</a>
-          <a class="action-secondary" href="https://www.linkedin.com/in/pratik0182/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="action-secondary" href="https://github.com/Pratik0182" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <button type="button" class="action-secondary" id="copyEmail" data-email="pkumarjee2006@gmail.com">Copy email</button>
+          <a class="action-secondary" href="assets/Pratik_Kumar_Singh_Resume.pdf" download="Pratik_Kumar_Singh_Resume.pdf">Download resume</a>
+          <a class="action-quiet" href="https://www.linkedin.com/in/pratik0182/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
       </section>
 
